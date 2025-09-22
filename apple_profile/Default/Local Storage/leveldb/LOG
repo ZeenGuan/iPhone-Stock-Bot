@@ -1,3 +1,6 @@
-2025/09/22-21:55:05.418 bb4d07 Reusing MANIFEST /Users/guanhanze/Desktop/Apple Script/apple_profile/Default/Local Storage/leveldb/MANIFEST-000001
-2025/09/22-21:55:05.420 bb4d07 Recovering log #10
-2025/09/22-21:55:05.421 bb4d07 Reusing old log /Users/guanhanze/Desktop/Apple Script/apple_profile/Default/Local Storage/leveldb/000010.log 
+2025/09/22-21:56:39.307 bb5a8e Reusing MANIFEST /Users/guanhanze/Desktop/Apple Script/apple_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2025/09/22-21:56:39.311 bb5a8e Recovering log #10
+2025/09/22-21:56:39.311 bb5a8e Reusing old log /Users/guanhanze/Desktop/Apple Script/apple_profile/Default/Local Storage/leveldb/000010.log 
+2025/09/22-21:57:15.572 bb5a8e Level-0 table #14: started
+2025/09/22-21:57:15.577 bb5a8e Level-0 table #14: 8043 bytes OK
+2025/09/22-21:57:15.580 bb5a8e Delete type=0 #10

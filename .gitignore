@@ -1,0 +1,4 @@
+.DS_Store
+.env
+apple_profile/
+__pycache__/
