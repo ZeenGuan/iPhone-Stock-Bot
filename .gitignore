@@ -1,4 +1,4 @@
 .DS_Store
 .env
 apple_profile/
-__pycache__/
+__pycache__/.env
